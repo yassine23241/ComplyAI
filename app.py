@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request, jsonify, send_file
 import json, io
-from ComplyAI.compliance_engine import classify_risk, generate_checklist, generate_pdf_report
+from compliance_engine import classify_risk, generate_checklist, generate_pdf_report
 
 app = Flask(__name__)
 
